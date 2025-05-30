@@ -1,0 +1,495 @@
+[
+  {
+    "line": 2,
+    "elements": [
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 2249571700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.precondition()"
+            }
+          }
+        ],
+        "line": 4,
+        "name": "",
+        "description": "To validate login with valid username and valid password",
+        "id": "to-validate-login-functionality-in-facebook-application;",
+        "after": [
+          {
+            "result": {
+              "duration": 15900,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.postcondition()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 1205259700,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "User To launch the url of the test application",
+            "match": {
+              "location": "FbloginSteoDefinition.user_To_launch_the_url_of_the_test_application()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 318680800,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "User To pass the data in email field",
+            "match": {
+              "location": "FbloginSteoDefinition.user_To_pass_the_data_in_email_field()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 155869300,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "User To pass the data in password field",
+            "match": {
+              "location": "FbloginSteoDefinition.user_To_pass_the_data_in_password_field()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 116021400,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "User To click on the login button",
+            "match": {
+              "location": "FbloginSteoDefinition.user_To_click_on_the_login_button()"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Feature3"
+          }
+        ]
+      },
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 1416685100,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.precondition()"
+            }
+          }
+        ],
+        "line": 20,
+        "name": "",
+        "description": "To validate the positive and negative combination of login functionality",
+        "id": "to-validate-login-functionality-in-facebook-application;;;2",
+        "after": [
+          {
+            "result": {
+              "duration": 18100,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.postcondition()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 1423162500,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "User To launch the url of the test application",
+            "match": {
+              "location": "FbloginSteoDefinition.user_To_launch_the_url_of_the_test_application()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 108335700,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "User To pass the data \"nive@gmail.com\" in email field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"nive@gmail.com\"",
+                  "offset": 22
+                }
+              ],
+              "location": "FbloginSteoDefinition.user_To_pass_the_data_in_email_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 103953500,
+              "status": "passed"
+            },
+            "line": 15,
+            "name": "User To pass the data \"123456\" in password field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"123456\"",
+                  "offset": 22
+                }
+              ],
+              "location": "FbloginSteoDefinition.user_To_pass_the_data_in_password_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 96394400,
+              "status": "passed"
+            },
+            "line": 16,
+            "name": "User To click on the login button",
+            "match": {
+              "location": "FbloginSteoDefinition.user_To_click_on_the_login_button()"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Feature3"
+          }
+        ]
+      },
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 1379747200,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.precondition()"
+            }
+          }
+        ],
+        "line": 21,
+        "name": "",
+        "description": "To validate the positive and negative combination of login functionality",
+        "id": "to-validate-login-functionality-in-facebook-application;;;3",
+        "after": [
+          {
+            "result": {
+              "duration": 30700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.postcondition()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 1530636700,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "User To launch the url of the test application",
+            "match": {
+              "location": "FbloginSteoDefinition.user_To_launch_the_url_of_the_test_application()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 110856800,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "User To pass the data \"nithu@gmail.com\" in email field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"nithu@gmail.com\"",
+                  "offset": 22
+                }
+              ],
+              "location": "FbloginSteoDefinition.user_To_pass_the_data_in_email_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 186422500,
+              "status": "passed"
+            },
+            "line": 15,
+            "name": "User To pass the data \"0456c8\" in password field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"0456c8\"",
+                  "offset": 22
+                }
+              ],
+              "location": "FbloginSteoDefinition.user_To_pass_the_data_in_password_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 120548600,
+              "status": "passed"
+            },
+            "line": 16,
+            "name": "User To click on the login button",
+            "match": {
+              "location": "FbloginSteoDefinition.user_To_click_on_the_login_button()"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Feature3"
+          }
+        ]
+      },
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 1397059900,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.precondition()"
+            }
+          }
+        ],
+        "line": 22,
+        "name": "",
+        "description": "To validate the positive and negative combination of login functionality",
+        "id": "to-validate-login-functionality-in-facebook-application;;;4",
+        "after": [
+          {
+            "result": {
+              "duration": 27400,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.postcondition()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 1689192400,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "User To launch the url of the test application",
+            "match": {
+              "location": "FbloginSteoDefinition.user_To_launch_the_url_of_the_test_application()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 299172200,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "User To pass the data \"jaishu@gmail.com\" in email field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"jaishu@gmail.com\"",
+                  "offset": 22
+                }
+              ],
+              "location": "FbloginSteoDefinition.user_To_pass_the_data_in_email_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 257616800,
+              "status": "passed"
+            },
+            "line": 15,
+            "name": "User To pass the data \"123rt6\" in password field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"123rt6\"",
+                  "offset": 22
+                }
+              ],
+              "location": "FbloginSteoDefinition.user_To_pass_the_data_in_password_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 140781100,
+              "status": "passed"
+            },
+            "line": 16,
+            "name": "User To click on the login button",
+            "match": {
+              "location": "FbloginSteoDefinition.user_To_click_on_the_login_button()"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Feature3"
+          }
+        ]
+      },
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 2441376100,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.precondition()"
+            }
+          }
+        ],
+        "line": 23,
+        "name": "",
+        "description": "To validate the positive and negative combination of login functionality",
+        "id": "to-validate-login-functionality-in-facebook-application;;;5",
+        "after": [
+          {
+            "result": {
+              "duration": 286400,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.postcondition()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 2487581700,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "User To launch the url of the test application",
+            "match": {
+              "location": "FbloginSteoDefinition.user_To_launch_the_url_of_the_test_application()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 136557100,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "User To pass the data \"student\" in email field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"student\"",
+                  "offset": 22
+                }
+              ],
+              "location": "FbloginSteoDefinition.user_To_pass_the_data_in_email_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 206459000,
+              "status": "passed"
+            },
+            "line": 15,
+            "name": "User To pass the data \"nive123\" in password field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"nive123\"",
+                  "offset": 22
+                }
+              ],
+              "location": "FbloginSteoDefinition.user_To_pass_the_data_in_password_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 147777300,
+              "status": "passed"
+            },
+            "line": 16,
+            "name": "User To click on the login button",
+            "match": {
+              "location": "FbloginSteoDefinition.user_To_click_on_the_login_button()"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Feature3"
+          }
+        ]
+      }
+    ],
+    "name": "To validate login functionality in facebook application",
+    "description": "",
+    "id": "to-validate-login-functionality-in-facebook-application",
+    "keyword": "Feature",
+    "uri": "src/main/resources/Fblogin.feature",
+    "tags": [
+      {
+        "name": "@Feature3",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  }
+]

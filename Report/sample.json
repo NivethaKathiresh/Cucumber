@@ -1,0 +1,555 @@
+[
+  {
+    "line": 2,
+    "elements": [
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 3194947300,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.precondition()"
+            }
+          }
+        ],
+        "line": 4,
+        "name": "",
+        "description": "To validate login with valid username and valid password",
+        "id": "to-validate-login-functionality-in-linkedln-application;",
+        "after": [
+          {
+            "result": {
+              "duration": 37600,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.postcondition()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 3648492600,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "To launch the url of the test application",
+            "match": {
+              "location": "linkedlnSignin.to_launch_the_url_of_the_test_application()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 1717665200,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "To click the signin button",
+            "match": {
+              "location": "linkedlnSignin.to_click_the_signin_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 570579500,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "To pass the data in email field",
+            "match": {
+              "location": "linkedlnSignin.to_pass_the_data_in_email_field()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 233253000,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "To pass the data in password field",
+            "match": {
+              "location": "linkedlnSignin.to_pass_the_data_in_password_field()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1239900500,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "To click on the login button",
+            "match": {
+              "location": "linkedlnSignin.to_click_on_the_login_button()"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Feature2"
+          }
+        ]
+      },
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 2254836200,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.precondition()"
+            }
+          }
+        ],
+        "line": 22,
+        "name": "",
+        "description": "To validate the positive and negative combination of login functionality",
+        "id": "to-validate-login-functionality-in-linkedln-application;;;2",
+        "after": [
+          {
+            "result": {
+              "duration": 41000,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.postcondition()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 3529061100,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "To launch the url of the test application",
+            "match": {
+              "location": "linkedlnSignin.to_launch_the_url_of_the_test_application()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2010446600,
+              "status": "passed"
+            },
+            "line": 15,
+            "name": "To click on the signin button",
+            "match": {
+              "location": "linkedlnSignin.to_click_on_the_signin_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 489885700,
+              "status": "passed"
+            },
+            "line": 16,
+            "name": "To pass the data \"nive@gmail.com\" in email field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"nive@gmail.com\"",
+                  "offset": 17
+                }
+              ],
+              "location": "linkedlnSignin.to_pass_the_data_in_email_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 177287800,
+              "status": "passed"
+            },
+            "line": 17,
+            "name": "To pass the data \"123456\" in password field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"123456\"",
+                  "offset": 17
+                }
+              ],
+              "location": "linkedlnSignin.to_pass_the_data_in_password_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1386967800,
+              "status": "passed"
+            },
+            "line": 18,
+            "name": "To click on the login button",
+            "match": {
+              "location": "linkedlnSignin.to_click_on_the_login_button()"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Feature2"
+          }
+        ]
+      },
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 2431159000,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.precondition()"
+            }
+          }
+        ],
+        "line": 23,
+        "name": "",
+        "description": "To validate the positive and negative combination of login functionality",
+        "id": "to-validate-login-functionality-in-linkedln-application;;;3",
+        "after": [
+          {
+            "result": {
+              "duration": 31700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.postcondition()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 3163153700,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "To launch the url of the test application",
+            "match": {
+              "location": "linkedlnSignin.to_launch_the_url_of_the_test_application()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2032455200,
+              "status": "passed"
+            },
+            "line": 15,
+            "name": "To click on the signin button",
+            "match": {
+              "location": "linkedlnSignin.to_click_on_the_signin_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 455875300,
+              "status": "passed"
+            },
+            "line": 16,
+            "name": "To pass the data \"nithu@gmail.com\" in email field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"nithu@gmail.com\"",
+                  "offset": 17
+                }
+              ],
+              "location": "linkedlnSignin.to_pass_the_data_in_email_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 168888200,
+              "status": "passed"
+            },
+            "line": 17,
+            "name": "To pass the data \"0456c8\" in password field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"0456c8\"",
+                  "offset": 17
+                }
+              ],
+              "location": "linkedlnSignin.to_pass_the_data_in_password_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 2557334500,
+              "status": "passed"
+            },
+            "line": 18,
+            "name": "To click on the login button",
+            "match": {
+              "location": "linkedlnSignin.to_click_on_the_login_button()"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Feature2"
+          }
+        ]
+      },
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 2845848700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.precondition()"
+            }
+          }
+        ],
+        "line": 24,
+        "name": "",
+        "description": "To validate the positive and negative combination of login functionality",
+        "id": "to-validate-login-functionality-in-linkedln-application;;;4",
+        "after": [
+          {
+            "result": {
+              "duration": 34500,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.postcondition()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 3337034500,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "To launch the url of the test application",
+            "match": {
+              "location": "linkedlnSignin.to_launch_the_url_of_the_test_application()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2150834300,
+              "status": "passed"
+            },
+            "line": 15,
+            "name": "To click on the signin button",
+            "match": {
+              "location": "linkedlnSignin.to_click_on_the_signin_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 311644300,
+              "status": "passed"
+            },
+            "line": 16,
+            "name": "To pass the data \"jaishu@gmail.com\" in email field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"jaishu@gmail.com\"",
+                  "offset": 17
+                }
+              ],
+              "location": "linkedlnSignin.to_pass_the_data_in_email_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 229388600,
+              "status": "passed"
+            },
+            "line": 17,
+            "name": "To pass the data \"123rt6\" in password field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"123rt6\"",
+                  "offset": 17
+                }
+              ],
+              "location": "linkedlnSignin.to_pass_the_data_in_password_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1869425600,
+              "status": "passed"
+            },
+            "line": 18,
+            "name": "To click on the login button",
+            "match": {
+              "location": "linkedlnSignin.to_click_on_the_login_button()"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Feature2"
+          }
+        ]
+      },
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 3330767100,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.precondition()"
+            }
+          }
+        ],
+        "line": 25,
+        "name": "",
+        "description": "To validate the positive and negative combination of login functionality",
+        "id": "to-validate-login-functionality-in-linkedln-application;;;5",
+        "after": [
+          {
+            "result": {
+              "duration": 27800,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.postcondition()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 3527281500,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "To launch the url of the test application",
+            "match": {
+              "location": "linkedlnSignin.to_launch_the_url_of_the_test_application()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2513535100,
+              "status": "passed"
+            },
+            "line": 15,
+            "name": "To click on the signin button",
+            "match": {
+              "location": "linkedlnSignin.to_click_on_the_signin_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 514815500,
+              "status": "passed"
+            },
+            "line": 16,
+            "name": "To pass the data \"student\" in email field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"student\"",
+                  "offset": 17
+                }
+              ],
+              "location": "linkedlnSignin.to_pass_the_data_in_email_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 212028300,
+              "status": "passed"
+            },
+            "line": 17,
+            "name": "To pass the data \"nive123\" in password field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"nive123\"",
+                  "offset": 17
+                }
+              ],
+              "location": "linkedlnSignin.to_pass_the_data_in_password_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 232349200,
+              "status": "passed"
+            },
+            "line": 18,
+            "name": "To click on the login button",
+            "match": {
+              "location": "linkedlnSignin.to_click_on_the_login_button()"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Feature2"
+          }
+        ]
+      }
+    ],
+    "name": "To validate login functionality in linkedln application",
+    "description": "",
+    "id": "to-validate-login-functionality-in-linkedln-application",
+    "keyword": "Feature",
+    "uri": "src/main/resources/linkdlnSignin.feature",
+    "tags": [
+      {
+        "name": "@Feature2",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  }
+]
