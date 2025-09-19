@@ -1,34 +1,34 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<testsuite failures="0" name="cucumber.runtime.formatter.JUnitFormatter" skipped="0" tests="5" time="19.729794">
-<testcase classname="To validate login functionality in facebook application" name="_2" time="4.04723">
+<testsuite failures="0" name="cucumber.runtime.formatter.JUnitFormatter" skipped="0" tests="5" time="14.730446">
+<testcase classname="To validate login functionality in facebook application" name="_2" time="4.129202">
 <system-out><![CDATA[When User To launch the url of the test application.........................passed
 And User To pass the data in email field....................................passed
 And User To pass the data in password field.................................passed
 And User To click on the login button.......................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="To validate login functionality in facebook application" name="_3" time="3.148855">
+<testcase classname="To validate login functionality in facebook application" name="_3" time="2.7666">
 <system-out><![CDATA[When User To launch the url of the test application.........................passed
 And User To pass the data "nive@gmail.com" in email field...................passed
 And User To pass the data "123456" in password field........................passed
 And User To click on the login button.......................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="To validate login functionality in facebook application" name="_4" time="3.328678">
+<testcase classname="To validate login functionality in facebook application" name="_4" time="2.510331">
 <system-out><![CDATA[When User To launch the url of the test application.........................passed
 And User To pass the data "nithu@gmail.com" in email field..................passed
 And User To pass the data "0456c8" in password field........................passed
 And User To click on the login button.......................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="To validate login functionality in facebook application" name="_5" time="3.784197">
+<testcase classname="To validate login functionality in facebook application" name="_5" time="2.716363">
 <system-out><![CDATA[When User To launch the url of the test application.........................passed
 And User To pass the data "jaishu@gmail.com" in email field.................passed
 And User To pass the data "123rt6" in password field........................passed
 And User To click on the login button.......................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="To validate login functionality in facebook application" name="_6" time="5.420834">
+<testcase classname="To validate login functionality in facebook application" name="_6" time="2.60795">
 <system-out><![CDATA[When User To launch the url of the test application.........................passed
 And User To pass the data "student" in email field..........................passed
 And User To pass the data "nive123" in password field.......................passed
